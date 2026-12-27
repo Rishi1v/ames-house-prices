@@ -4,6 +4,10 @@ How much better can six home features predict a sale price than one fixed guess?
 
 ## Try it
 
+**[Open the live house price explorer](https://rishi1v.github.io/ames-house-prices/)**
+
+### Run offline
+
 Choose **Code → Download ZIP**, extract the folder and open **index.html** in a browser. The demo works offline. Adjust the sliders to see how the fitted model responds. Reset returns to a 1,500 ft² home built in 1975 with a predicted price of **$167,348**.
 
 ## How well did it work?
